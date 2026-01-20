@@ -1,0 +1,24 @@
+.container{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+.card{
+    background: #f4f4f4;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+}
+
+h1{
+    color: #333;
+}
+h3{
+    font-size: 2rem;
+    color: #007bff;
+}
+p{
+    font-size: 1.5rem;
+}
